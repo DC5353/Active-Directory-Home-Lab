@@ -284,8 +284,9 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
  - Finally, set the Preferred DNS Server to the loopback address, 127.0.0.1.
  - Then click `OK`, then restart the Server.
 
+<p align="center">
 <img width="396" height="454" alt="IP" src="https://github.com/user-attachments/assets/4e4f4fe8-0c26-40ff-9d12-e315bbb74026" />
-
+</p>
 
   
 </details>
