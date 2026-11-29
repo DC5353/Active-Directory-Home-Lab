@@ -264,7 +264,9 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
  - "Ethernet 2" has an APIPA Address and lacks a Default Gateway or DNS server. This indicates that Ethernet 2 attempted to obtain an IP address from a DHCP server but couldn't find one.
 
+<p align="center">
 <img width="732" height="466" alt="NC D" src="https://github.com/user-attachments/assets/ca247d6c-6fbe-4f6d-8cb3-447edea00aff" />
+</p>
 
  4. Now we can rename both adapters to clarify what they are intended to do. "Ethernet" will be renamed to "Internet" and "Ethernet 2" will be renamed to "Internal".
 
