@@ -254,16 +254,17 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
 <img width="1127" height="595" alt="NC2" src="https://github.com/user-attachments/assets/89224f61-e696-4150-813b-be1b6667bc64" />
 
-3. Because of the Ethernet `Status` page, we can see the IPv4 connectivity of both adapters and the activity of bytes being sent and received by one another. Seeing that the second adapter, "Ethernet 2", is not connected to the internet and not receiving any bytes, we know that it is the internal network adapter. Your first "Ethernet" IPv4 connection may show "No Internet access" or "Internet"; in my case, it shows "No Internet access." However, I can still use Edge and access the web normally.
-
-Another way to verify is by clicking the `Details...`.
+3. Because of the Ethernet `Status` page, we can see the IPv4 connectivity of both adapters and the activity of bytes being sent and received by one another. Seeing that the second adapter, "Ethernet 2", is not connected to the internet and not receiving any bytes, we know that it is the internal network adapter. Your first "Ethernet" IPv4 connection may show "No Internet access" or "Internet"; in my case, it shows "No Internet access." However, I can still use Edge and access the web normally. Another way to verify is by clicking the `Details...`.
 
 <p align="center">
   <img width="726" height="443" alt="ES 1 2" src="https://github.com/user-attachments/assets/19b98ef8-8c54-41e7-87e2-f8adb3f61c60" />
 </p>
 
+ - "Ethernet" has a valid IPv4 address, along with a Default Gateway, DHCP, and DNS servers.
 
+ - "Ethernet 2" has an APIPA Address and lacks a Default Gateway or DNS server. This indicates that Ethernet 2 attempted to obtain an IP address from a DHCP server but couldn't find one.
 
+<img width="732" height="466" alt="NC D" src="https://github.com/user-attachments/assets/ca247d6c-6fbe-4f6d-8cb3-447edea00aff" />
 
 
 
