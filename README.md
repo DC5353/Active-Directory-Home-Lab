@@ -288,6 +288,11 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 <img width="396" height="454" alt="IP" src="https://github.com/user-attachments/assets/4e4f4fe8-0c26-40ff-9d12-e315bbb74026" />
 </p>
 
+ 6. Verify the Static IP changeover by > `Local Server`, then click one of the Ethernet adapters > right-click the "Internal" network adapter > `Status` > `Details...`.
+
+<p align="center">
+<img width="362" height="434" alt="V IP" src="https://github.com/user-attachments/assets/3de9818a-fcd5-4616-81be-a62220795e7d" />
+</p>
   
 </details>
 
