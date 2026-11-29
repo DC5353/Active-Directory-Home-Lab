@@ -244,13 +244,15 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 <details>
 <summary>Configuring a Static IP for the DC</summary>
 
- 1. To start, access the network adapters within the VM. On the Server Manager Dashboard, click `Local Server` then click one of the Ethernet adapters.
+ 1. To start, access the network adapters within the VM. On the Server Manager Dashboard, click `Local Server`, then click one of the Ethernet adapters.
 
 <img width="1458" height="969" alt="IPv4" src="https://github.com/user-attachments/assets/b9c2e66d-6c5d-473f-97dc-319383649d14" />
 
+ 2. Now we need to identify the internal network adapter and the network adapter that accesses the internet. Click `Status` after right-clicking on `Ethernet` and `Ethernet 2`.
 
+<img width="1127" height="588" alt="NC1" src="https://github.com/user-attachments/assets/b8405a36-a27c-485d-b4c6-551ad0037999" />
 
-
+<img width="1127" height="595" alt="NC2" src="https://github.com/user-attachments/assets/89224f61-e696-4150-813b-be1b6667bc64" />
 
 
 
