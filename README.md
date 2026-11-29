@@ -272,9 +272,13 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
 <img width="1122" height="591" alt="Rename" src="https://github.com/user-attachments/assets/e6e77011-c7be-4ab7-aba6-c014fa717103" />
 
+ 5. Configure the server IP by right-clicking the "Internal" network adapter and click `Properties`.
 
+<img width="1125" height="591" alt="Internal P" src="https://github.com/user-attachments/assets/d3a689e8-a3f3-4925-8a64-706ab314ffbb" />
 
+ - In the `Properties` window, double-click "Internet Protocol Version 4 (TCP/IPv4)".
 
+<img width="1127" height="592" alt="IP N" src="https://github.com/user-attachments/assets/e14a7b2d-844d-4ac6-b828-36697f8dac19" />
 
 
 
