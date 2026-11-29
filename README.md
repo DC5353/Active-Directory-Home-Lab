@@ -259,7 +259,7 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 Another way to verify is by clicking the `Details...`.
 
 <p align="center">
-  <img width="726" height="443" alt="ES 1 2" src="https://github.com/user-attachments/assets/3e835da4-12d7-4e06-8344-01fa93e73257" />
+  <img width="726" height="443" alt="ES 1 2" src="https://github.com/user-attachments/assets/19b98ef8-8c54-41e7-87e2-f8adb3f61c60" />
 </p>
 
 
