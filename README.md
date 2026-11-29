@@ -237,7 +237,7 @@ The first step is to identify the server by changing its name.
 
 </details>
 
- ## Configuring a Static IP
+ ## Configuring a Static IP for the Server
 
 Configuring a static IP on the domain controller's internal NIC provides DNS, DHCP, and routing must keep a fixed address so clients can always locate it. A changing IP would break domain authentication, name resolution, and internet access for every client.
 
