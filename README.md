@@ -279,7 +279,12 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
 <img width="1127" height="592" alt="IP N" src="https://github.com/user-attachments/assets/e14a7b2d-844d-4ac6-b828-36697f8dac19" />
 
+ - Select the following IP address and set the IP address to 172.50.0.1.
+ - The subnet mask will be configured as 255.255.255.0.
+ - Finally, set the Preferred DNS Server to the loopback address, 127.0.0.1.
+ - Then click `OK`, then restart the Server.
 
+<img width="396" height="454" alt="IP" src="https://github.com/user-attachments/assets/4e4f4fe8-0c26-40ff-9d12-e315bbb74026" />
 
 
   
