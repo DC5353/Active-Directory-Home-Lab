@@ -262,8 +262,7 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
  - "Ethernet" has a valid IPv4 address, along with a Default Gateway, DHCP, and DNS servers.
 
- - "Ethernet 2" has an APIPA Address and lacks a Default Gateway or DNS server. This indicates that Ethernet 2 attempted to obtain an IP address from a DHCP server but couldn't find one.
-
+ - "Ethernet 2" has an APIPA address. APIPA stands for Automatic Private IP Addressing, a networking feature that allows a device to self-assign an IP address when it cannot reach a DHCP server. The assigned address falls within the 169.254.0.0/16 block, with a standard subnet mask of 255.255.0.0 (/16). This shows that Ethernet 2 looked for an IP address from a DHCP server but was unable to locate one.
 <p align="center">
 <img width="732" height="466" alt="NC D" src="https://github.com/user-attachments/assets/ca247d6c-6fbe-4f6d-8cb3-447edea00aff" />
 </p>
