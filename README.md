@@ -266,6 +266,14 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
 <img width="732" height="466" alt="NC D" src="https://github.com/user-attachments/assets/ca247d6c-6fbe-4f6d-8cb3-447edea00aff" />
 
+ 4. Now we can rename both adapters to clarify what they are intended to do. "Ethernet" will be renamed to "Internet" and "Ethernet 2" will be renamed to "Internal".
+
+
+
+
+
+
+
 
 
   
