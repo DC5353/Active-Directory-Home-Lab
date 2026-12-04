@@ -304,16 +304,19 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 <summary>Creating An Admin Account</summary>
 
 
-
-
+</details>    
+  
+<details>
+<summary>Creating Organizatioal Unit (OUs)</summary>
 
 
 </details>
-    
-  
+
+<details>
+<summary>Sript for Adding Users</summary>
 
 
-
+</details>
 
 
 
