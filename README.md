@@ -312,10 +312,17 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 <img width="963" height="608" alt="OUs" src="https://github.com/user-attachments/assets/ea47519b-1a5c-4e81-ace8-bdd94e32dee5" />
 
  - Name the OU "ADMINS" and uncheck "Protect container from accidental deletion", then click `OK`.
- - Note: Why should "Protect container from accidental deletion" be unchecked? Even an administrator cannot remove it until the protection is removed, since that checkbox adds a Deny permission for Everyone on the OU's Delete action. That gets in the way in a lab setting.
+ - Note: Why should "Protect container from accidental deletion" be unchecked? Even an administrator cannot remove it until the protection is removed, since that checkbox adds a Deny permission for Everyone on the OU's Delete action. That will get in the way in this lab setting.
 
+<p align="center">
 <img width="439" height="379" alt="ADMINS" src="https://github.com/user-attachments/assets/ae2b838a-7aec-4d93-ab26-f22c48f29cb3" />
+<p/>
 
+ - Now that the ADMINS folder is created, right-click the folder and select `New`, then `User`.
+
+<p align="center">
+<img width="966" height="611" alt="Users" src="https://github.com/user-attachments/assets/006bcb61-9882-44dc-b40a-75d03a1181cf" />
+<p/>
 
 
 
