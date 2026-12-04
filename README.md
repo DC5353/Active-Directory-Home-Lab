@@ -326,7 +326,9 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 
 For the user, input your own name to simplify the process, then click `Next`.
 
+<p align="center">
 <img width="441" height="383" alt="ME" src="https://github.com/user-attachments/assets/68a0c51d-6ff3-4b97-91aa-c3dcdd972fa5" />
+<p/>
 
 
 
