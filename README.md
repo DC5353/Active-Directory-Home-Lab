@@ -296,9 +296,19 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
   
 </details>
 
+## Active Directory Users and Computers
+
+System administrators utilize the Microsoft Management Console (MMC) snap-in Active Directory Users and Computers (ADUC) to manage users, groups, computers, and organizational units (OUs), among other essential Active Directory objects.
+
+<details>
+<summary>Creating An Admin Account</summary>
 
 
 
+
+
+
+</details>
     
   
 
