@@ -338,6 +338,10 @@ Next, input a password, uncheck "User must change password at next logon", and c
 <img width="439" height="379" alt="NF" src="https://github.com/user-attachments/assets/de411bcd-39e1-4f18-a2d1-cead100bada4" />
 <p/>
 
+ ## Promoting Users To Admin
+
+
+
 </details>    
   
 <details>
