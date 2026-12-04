@@ -330,7 +330,11 @@ For the user, input your own name to simplify the process, then click `Next`.
 <img width="441" height="383" alt="ME" src="https://github.com/user-attachments/assets/68a0c51d-6ff3-4b97-91aa-c3dcdd972fa5" />
 <p/>
 
+Next, input a password and uncheck "User must change password at next logon" and check "Password never expires", then click `Next`.
 
+<p align="center">
+<img width="439" height="379" alt="NF" src="https://github.com/user-attachments/assets/de411bcd-39e1-4f18-a2d1-cead100bada4" />
+<p/>
 
 </details>    
 
