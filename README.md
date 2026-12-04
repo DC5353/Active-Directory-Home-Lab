@@ -302,6 +302,7 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 
 <details>
 <summary>Creating Organizatioal Unit (OUs)</summary>
+  
  - On the Server Manager dashboard, click `Tools` and select `Active Directory Users and Computers`.
 
 <img width="1460" height="952" alt="ADU C" src="https://github.com/user-attachments/assets/8abb8a28-68dd-45b2-9508-f1301e649023" />
