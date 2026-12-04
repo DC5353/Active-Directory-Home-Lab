@@ -332,13 +332,27 @@ For the user, input your own name to simplify the process, then click `Next`.
 <img width="441" height="383" alt="ME" src="https://github.com/user-attachments/assets/68a0c51d-6ff3-4b97-91aa-c3dcdd972fa5" />
 <p/>
 
-Next, input a password, uncheck "User must change password at next logon", and check "Password never expires", then click `Next`.
+Next, input a password, uncheck "User must change password at next logon", and check "Password never expires"; then click `Next`.
 
 <p align="center">
 <img width="439" height="379" alt="NF" src="https://github.com/user-attachments/assets/de411bcd-39e1-4f18-a2d1-cead100bada4" />
 <p/>
 
  ## Promoting Users To Admin
+
+  - Now that we have a user account inside the "ADMINS" folder, we have to give it privileges by promoting it. 
+
+<img width="964" height="616" alt="ADmin" src="https://github.com/user-attachments/assets/80fca9fd-0fe9-4252-9247-7e6e5e5c88da" />
+
+  - To promote this account, right-click on the user and select `Properties`.
+
+<img width="963" height="610" alt="Properties" src="https://github.com/user-attachments/assets/95b97e9a-b726-4f6a-bb5d-b7bc2e82a435" />
+
+  - In the properties window, click Member Of, then click Add
+
+<img width="410" height="539" alt="General" src="https://github.com/user-attachments/assets/f49098e7-22f5-4fd7-b33a-1a9e314c06dd" />
+
+<img width="412" height="538" alt="Member of" src="https://github.com/user-attachments/assets/bdf13ca0-b20f-4e51-aac3-73f14217166f" />
 
 
 
