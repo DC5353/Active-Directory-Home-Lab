@@ -356,8 +356,21 @@ Next, input a password, uncheck "User must change password at next logon", and c
 
   - In the "Enter the object names to select" section, input domain admins, then click `Check Names`.
 
+<p align="center">
+<img width="457" height="251" alt="DA1" src="https://github.com/user-attachments/assets/ed94252b-f914-4236-8dfb-c57ff395cd81" />
+<p/>
 
+  - After clicking `Check Names`, domain admins will be underlined; click `OK`.
 
+<p align="center">
+<img width="457" height="253" alt="DA2" src="https://github.com/user-attachments/assets/f5206c65-2625-4499-a643-497ca56395dd" />
+<p/>
+
+Now that the user has been added to Domain Admins, click `Apply`, then `OK`.
+
+<p align="center">
+<img width="413" height="540" alt="DA3" src="https://github.com/user-attachments/assets/f9e11dbb-6a11-44c5-bc33-f2c13685cfed" />
+<p/>
 
 </details>    
   
