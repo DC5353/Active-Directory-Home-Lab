@@ -307,6 +307,19 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 
 <img width="1460" height="952" alt="ADU C" src="https://github.com/user-attachments/assets/8abb8a28-68dd-45b2-9508-f1301e649023" />
 
+ - Right-click ITCrop.com > `New` > `Organizational Unit`.
+
+<img width="963" height="608" alt="OUs" src="https://github.com/user-attachments/assets/ea47519b-1a5c-4e81-ace8-bdd94e32dee5" />
+
+ - Name the OU "ADMINS" and uncheck "Protect container from accidental deletion", then click `OK`.
+ - Note: Why should "Protect container from accidental deletion" be unchecked? Even an administrator cannot remove it until the protection is removed, since that checkbox adds a Deny permission for Everyone on the OU's Delete action. That gets in the way in a lab setting.
+
+<img width="439" height="379" alt="ADMINS" src="https://github.com/user-attachments/assets/ae2b838a-7aec-4d93-ab26-f22c48f29cb3" />
+
+
+
+
+
 </details>    
 
 
