@@ -354,6 +354,9 @@ Next, input a password, uncheck "User must change password at next logon", and c
 
 <img width="412" height="538" alt="Member of" src="https://github.com/user-attachments/assets/bdf13ca0-b20f-4e51-aac3-73f14217166f" />
 
+  - In the "Enter the object names to select" section, input domain admins, then click `Check Names`.
+
+
 
 
 </details>    
