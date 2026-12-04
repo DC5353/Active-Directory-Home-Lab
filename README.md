@@ -2,7 +2,7 @@
 # Active-Directory-Home-Lab #
 
 # This Active Directory project is a work in progress and will be updated as I continue building it.
-To practice and demonstrate fundamental systems administration skills, I built a virtualized Windows domain environment from scratch using **VirtualBox**. With a **Windows Server 2022** domain controller that additionally offers DHCP and NAT routing for a separate internal network, the lab simulates a small business network (`itcorp.com`). It demonstrates fundamental IT administration abilities, including group policy configuration, user account management, and fundamental troubleshooting methods, all of which are intended to mimic real-world situations.
+To practice and demonstrate fundamental systems administration skills, I built a virtualized Windows domain environment from scratch using **VirtualBox**. With a **Windows Server 2022** domain controller that additionally offers DHCP and NAT routing for a separate internal network, the lab simulates a small business network (`itcorp.com`). It demonstrates core IT administration skills, including group policy configuration, user account management, and basic troubleshooting methods, designed to mimic real-world situations.
 
 <img width="761" height="897" alt="Home Lab D drawio" src="https://github.com/user-attachments/assets/21b756f4-a5cf-420c-86ac-1559cae4447a" />
 
@@ -16,7 +16,7 @@ To practice and demonstrate fundamental systems administration skills, I built a
   - Follow the installation wizard to complete the setup.
 
 # 2. Download the Windows Server 2022 & Windows 11 ISO
- - To download the Windows Server 2022 ISO, go to the [Microsoft Evaluation Center](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022) and search for "Windows Server 2022." For both, you will need to select your language, and I recommend saving both ISO files in a folder that is not in your Downloads folder.
+ - To download the Windows Server 2022 ISO, go to the [Microsoft Evaluation Center](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022) and search for "Windows Server 2022." For both, select your language, and I recommend saving both ISO files in a folder outside your Downloads folder.
 
 
 <img width="1259" height="1272" alt="Windows Server 2022" src="https://github.com/user-attachments/assets/482817ee-2c10-4c8e-9b9e-27b9527cf118" />
@@ -112,7 +112,7 @@ Windows will then begin the installation process & restart itself.
 
 <img width="1019" height="849" alt="install p" src="https://github.com/user-attachments/assets/acd5238d-8adf-41d5-808d-958c30c344de" />
 
- - Once prompted, enter a password. I recommend something easy and write it down somewhere just in case; after all, this is just a lab. Then click `Finish`.
+ - Once prompted, enter a password. I recommend something easy and writing it down somewhere just in case; after all, this is just a lab. Then click `Finish`.
 
 <img width="1018" height="840" alt="C settings" src="https://github.com/user-attachments/assets/aced8d4e-be65-4d01-abc6-d21ebc7a868c" />
 
@@ -239,7 +239,7 @@ The first step is to identify the server by changing its name.
 
  ## Configuring a Static IP for the Server
 
-Configuring a static IP on the domain controller's internal NIC provides DNS, DHCP, and routing must keep a fixed address so clients can always locate it. A changing IP would break domain authentication, name resolution, and internet access for every client.
+Configuring a static IP on the domain controller's internal NIC provides DNS, DHCP, and routing, and must keep a fixed address so clients can always locate it. A changing IP would break domain authentication, name resolution, and internet access for every client.
 
 <details>
 <summary>Configuring a Static IP for the DC</summary>
@@ -254,7 +254,7 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
 <img width="1127" height="595" alt="NC2" src="https://github.com/user-attachments/assets/89224f61-e696-4150-813b-be1b6667bc64" />
 
-3. Because of the Ethernet `Status` page, we can see the IPv4 connectivity of both adapters and the activity of bytes being sent and received by one another. Seeing that the second adapter, "Ethernet 2", is not connected to the internet and not receiving any bytes, we know that it is the internal network adapter. Your first "Ethernet" IPv4 connection may show "No Internet access" or "Internet"; in my case, it shows "No Internet access." However, I can still use Edge and access the web normally. Another way to verify is by clicking the `Details...`.
+3. Because of the Ethernet `Status` page, we can see the IPv4 connectivity of both adapters and the activity of bytes being sent and received by one another. Seeing that the second adapter, "Ethernet 2", is not connected to the internet and not receiving any bytes, we know that it is the internal network adapter. Your first "Ethernet" IPv4 connection may show "No Internet access" or "Internet"; in my case, it shows "No Internet access." However, I can still use Edge and access the web normally. Another way to verify is by clicking `Details...`.
 
 <p align="center">
   <img width="726" height="443" alt="ES 1 2" src="https://github.com/user-attachments/assets/19b98ef8-8c54-41e7-87e2-f8adb3f61c60" />
@@ -302,6 +302,19 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 
 <details>
 <summary>Creating Organizatioal Unit (OUs)</summary>
+ - On the Server Manager dashboard, click `Tools` and select `Active Directory Users and Computers`.
+
+<img width="1460" height="952" alt="ADU C" src="https://github.com/user-attachments/assets/8abb8a28-68dd-45b2-9508-f1301e649023" />
+
+
+
+
+
+
+
+
+
+
 
 
 </details>    
