@@ -271,7 +271,7 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
 
 <img width="1122" height="591" alt="Rename" src="https://github.com/user-attachments/assets/e6e77011-c7be-4ab7-aba6-c014fa717103" />
 
- 5. Configure the server IP by right-clicking the "Internal" network adapter and click `Properties`.
+ 5. Configure the server IP by right-clicking the "Internal" network adapter and clicking `Properties`.
 
 <img width="1125" height="591" alt="Internal P" src="https://github.com/user-attachments/assets/d3a689e8-a3f3-4925-8a64-706ab314ffbb" />
 
@@ -302,7 +302,7 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 
 <details>
 <summary>Creating Organizatioal Unit (OUs)</summary>
- - On the Server Manager dashboard, click `Tools` and select `Active Directory Users and Computers`.
+ - On the Server Manager dashboard, click `Properties` and select `Active Directory Users and Computers`.
 
 <img width="1460" height="952" alt="ADU C" src="https://github.com/user-attachments/assets/8abb8a28-68dd-45b2-9508-f1301e649023" />
 
