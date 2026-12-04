@@ -374,6 +374,12 @@ Next, input a password, uncheck "User must change password at next logon", and c
 
   - Now you should be able to log out and sign in to your user account and have full access to Server Manager. From there, you should only use the admin user account you just created to add, delete, and manage Active Directory to practice real-world scenarios. 
 
+  - On the sign-in page, click "Other users" and input your username and password.
+
+<img width="1463" height="949" alt="ITCROP-Admin" src="https://github.com/user-attachments/assets/11b89c22-cb8d-40d8-8eae-c93d27356817" />
+
+<img width="1465" height="950" alt="Other user" src="https://github.com/user-attachments/assets/a2f12b21-d3f8-44d8-a226-21bf58ec9ce6" />
+
 
 
 </details>    
