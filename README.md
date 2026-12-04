@@ -366,11 +366,15 @@ Next, input a password, uncheck "User must change password at next logon", and c
 <img width="457" height="253" alt="DA2" src="https://github.com/user-attachments/assets/f5206c65-2625-4499-a643-497ca56395dd" />
 <p/>
 
-Now that the user has been added to Domain Admins, click `Apply`, then `OK`.
+  - Now that the user has been added to Domain Admins, click `Apply`, then `OK`.
 
 <p align="center">
 <img width="413" height="540" alt="DA3" src="https://github.com/user-attachments/assets/f9e11dbb-6a11-44c5-bc33-f2c13685cfed" />
 <p/>
+
+  - Now you should be able to log out and sign in to your user account and have full access to Server Manager. From there, you should only use the admin user account you just created to add, delete, and manage Active Directory to practice real-world scenarios. 
+
+
 
 </details>    
   
