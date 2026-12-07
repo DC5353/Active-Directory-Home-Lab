@@ -7,13 +7,12 @@ $USER_FIRST_LAST_LIST = Get-Content ".\Names.txt"
 $password = ConvertTo-SecureString $PASSWORD_FOR_USERS -AsPlainText -Force
 #New-ADOrganizationalUnit -Name _USERS -ProtectedFromAccidentalDeletion $false
 $ou       = (Get-ADOrganizationalUnit -Filter "Name -eq '$OU_NAME'").DistinguishedName
-$domain   = (Get-ADDomain).DNSRoot
 
 foreach ($n in $USER_FIRST_LAST_LIST) {
     $first    = $n.Split(" ")[0]
     $last     = $n.Split(" ")[1]
     $username = "$($first.Substring(0,1))$($last)".ToLower()
-    Write-Host "Creating user: $username" -ForegroundColor Cyan
+    Write-Host "Creating user: $username" -BackgroundColor Black -ForegroundColor Cyan
 
     New-ADUser -AccountPassword $password `
                -GivenName $first `
