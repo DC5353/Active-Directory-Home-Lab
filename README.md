@@ -416,13 +416,6 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 <img width="755" height="529" alt="Done" src="https://github.com/user-attachments/assets/fd8ed43d-74d4-44a3-9d01-aecd0b5b8196" />
 <p/>
 
-
-
-</details>
-
-<details>
-<summary>Sript for Adding Users</summary>
-
 </details>
 
 
