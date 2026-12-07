@@ -387,11 +387,13 @@ Next, input a password, uncheck "User must change password at next logon", and c
 <details>
 <summary>Creating Department Organizational Units</summary>
 
-For the Department OUs in this lab, we will use HR, IT, and Sales to mimic a real scenario. 
+For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real scenario. 
 
   - To start in the Server Manager dashboard, navigate to `Tools` > `Active Directory Users and Computers`. Now right-click `ITCrop.com` > `New` > `Organizational Unit`.
 
+<p align="center">
 <img width="752" height="528" alt="HR, IT, Sales" src="https://github.com/user-attachments/assets/05a70762-1101-4e28-b7c2-da7283595cf8" />
+<p/>
 
   - Now name the OU "HR" and uncheck `Protect Container from accidental deletion`, then click `OK`.
   - Repeat steps for "IT" and "Sales".
