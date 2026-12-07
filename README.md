@@ -408,6 +408,14 @@ For the Department OUs in this lab, we will use HR, IT, and Sales to mimic a rea
 <img width="437" height="378" alt="Sales" src="https://github.com/user-attachments/assets/a3dca97e-0ebc-4189-b0d0-70c2a6729d10" />
 <p/>
 
+  - Now all OU's have been created.
+
+<p align="center">
+<img width="755" height="529" alt="Done" src="https://github.com/user-attachments/assets/fd8ed43d-74d4-44a3-9d01-aecd0b5b8196" />
+<p/>
+
+
+
 </details>
 
 <details>
