@@ -5,6 +5,7 @@ $USER_FIRST_LAST_LIST = Get-Content ".\Names.txt"
 # ------------------------------------------------------- #
 
 $password = ConvertTo-SecureString $PASSWORD_FOR_USERS -AsPlainText -Force
+#New-ADOrganizationalUnit -Name _USERS -ProtectedFromAccidentalDeletion $false
 $ou       = (Get-ADOrganizationalUnit -Filter "Name -eq '$OU_NAME'").DistinguishedName
 $domain   = (Get-ADDomain).DNSRoot
 
