@@ -1,7 +1,7 @@
 # ----- Edit these variables for your own use case ----- #
 $PASSWORD_FOR_USERS = "Password1"
 $OU_NAME            = "Sales"
-$USER_FIRST_LAST_LIST = Get-Content "C:Names.txt"
+$USER_FIRST_LAST_LIST = Get-Content ".\Names.txt"
 # ------------------------------------------------------- #
 
 $password = ConvertTo-SecureString $PASSWORD_FOR_USERS -AsPlainText -Force
