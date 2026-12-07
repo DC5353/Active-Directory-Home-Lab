@@ -418,7 +418,9 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 
 </details>
 
+## Configuring RAS & NAT 
 
+Remote Access Service (RAS) is a Windows Server feature that allows remote users to connect to a local area network (LAN) over the internet, while Network Address Translation (NAT) is a method used to map multiple private IP addresses to a single public IP address, enabling internal devices to share one internet connection. In this Windows Server, these functions are managed through the Routing and Remote Access Service (RRAS) role, which can simultaneously handle VPN connections for remote access and NAT for internal network internet sharing. ⁠ RAS Gateway extends this capability for cloud and datacenter environments, supporting multitenant scenarios and dynamic routing via BGP.
 
 
 
