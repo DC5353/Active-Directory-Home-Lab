@@ -396,7 +396,7 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 <p/>
 
   - Now name the OU "HR" and uncheck `Protect Container from accidental deletion`, then click `OK`.
-  - Repeat steps for "IT" and "Sales".
+  - Repeat the steps for "IT" and "Sales".
 
 <p align="center">
 <img width="436" height="372" alt="HR" src="https://github.com/user-attachments/assets/bc3f157d-80bc-4e06-82c7-7d80c293dd20" />
