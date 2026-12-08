@@ -473,6 +473,27 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 <p align="center">
 <img width="419" height="436" alt="VPN RAS" src="https://github.com/user-attachments/assets/4c131dd6-61fd-4569-965a-27eef4698bd3" />
 <p/>
+
+  - Now leave "Web Server Role" and "Select role services" as is, then click `Next`.
+
+<p align="center">
+<img width="786" height="561" alt="WSR" src="https://github.com/user-attachments/assets/2e71245d-ea05-4ccf-9bb4-0419b1aae88d" />
+<p/>
+
+<p align="center">
+<img width="788" height="561" alt="SRS1" src="https://github.com/user-attachments/assets/ab0e5dfa-5d8a-4f7c-98e0-719c2d8d7d9f" />
+<p/>
+
+  - Click `Install`; you can safely close the window or wait until the process is complete, then click `Close`.
+
+<p align="center">
+<img width="789" height="561" alt="CIS" src="https://github.com/user-attachments/assets/46d63f5f-0a78-45d7-8818-11686a3039c4" />
+<p/>
+
+<p align="center">
+<img width="785" height="561" alt="IP1" src="https://github.com/user-attachments/assets/a4d12d9a-9301-450c-ab82-b8a06717e93f" />
+<p/>
+
   
 </details>
 
