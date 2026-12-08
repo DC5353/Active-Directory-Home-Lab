@@ -509,21 +509,35 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 <img width="622" height="446" alt="R RS1" src="https://github.com/user-attachments/assets/f14c9f69-881e-4593-bc63-c73002110d90" />
 <p/>
 
+  - When the setup wizard appears, click `Next`.
 
+<p align="center">
+<img width="503" height="424" alt="Wizard" src="https://github.com/user-attachments/assets/2e9f3556-bf90-4fe5-929b-e1b397f90c3e" />
+<p/>
 
+  - Select "Network address translation", then click `Next`.
 
+<p align="center">
+<img width="503" height="423" alt="Config NAT" src="https://github.com/user-attachments/assets/71fbc066-b2ca-4d52-b7d8-36c5ff61d659" />
+<p/>
 
+  - Select "Use this Public Interface to connect to the Internet", then select the "Internet" adapter that we renamed in the Configuring A Static IP section. Then click `Next`.
 
+<p align="center">
+<img width="502" height="421" alt="NAT IC" src="https://github.com/user-attachments/assets/80d75989-4b7b-4c31-b558-3af955b6be2a" />
+<p/>
 
+  - Finally, click `Finish`.
 
+<p align="center">
+<img width="503" height="420" alt="SRAM" src="https://github.com/user-attachments/assets/06533608-5bdc-4621-a4fd-3a0209ff42d2" />
+<p/>
 
+  - Now the DC1 is up and configured.
 
-
-
-
-
-
-
+<p align="center">
+<img width="621" height="442" alt="DC1 R" src="https://github.com/user-attachments/assets/b83e16e8-2248-4f89-8abf-f212bf917e1e" />
+<p/>
   
 </details>
 
