@@ -503,6 +503,24 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 
 <img width="1466" height="955" alt="R RA" src="https://github.com/user-attachments/assets/a79a0789-8e4d-40ef-a23a-d0a12e4e4ebb" />
 
+  - Now right-click the domain controller (DC1), then click `Configure and Enable Routing and Remote Access`.
+
+<p align="center">
+<img width="622" height="446" alt="R RS1" src="https://github.com/user-attachments/assets/f14c9f69-881e-4593-bc63-c73002110d90" />
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
