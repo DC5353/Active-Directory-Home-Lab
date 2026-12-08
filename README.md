@@ -454,7 +454,7 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 <img width="789" height="563" alt="SSR" src="https://github.com/user-attachments/assets/5b85e8de-3a13-4c8d-b5c9-1c790c62f2b3" />
 <p/>
 
-  - On the "Select features" and "Remote Access" page, leave everything as is, then click `Next`.
+  - On the "Select features" and "Remote Access" pages, leave everything as is, then click `Next`.
 
 <p align="center">
 <img width="788" height="561" alt="SF" src="https://github.com/user-attachments/assets/003962e9-fb27-4ba0-bcd6-9ca98da7f38c" />
@@ -464,12 +464,15 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 <img width="786" height="561" alt="RS" src="https://github.com/user-attachments/assets/8178fb67-a5aa-4078-827c-178d94637c23" />
 <p/>
 
+  - Select "DirectAccess and VPN (RAS)", then click `Add Feature`, then click "Routing", then `Next`.
 
+<p align="center">
+<img width="787" height="563" alt="SRS" src="https://github.com/user-attachments/assets/be202c1a-1bc0-4264-aee5-a71bf220a737" />
+<p/>
 
-
-
-
-
+<p align="center">
+<img width="419" height="436" alt="VPN RAS" src="https://github.com/user-attachments/assets/4c131dd6-61fd-4569-965a-27eef4698bd3" />
+<p/>
   
 </details>
 
