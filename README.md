@@ -493,11 +493,20 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 <p align="center">
 <img width="785" height="561" alt="IP1" src="https://github.com/user-attachments/assets/a4d12d9a-9301-450c-ab82-b8a06717e93f" />
 <p/>
-
   
 </details>
 
+<details>
+  <summary>Configure Network Address Translation (NAT)</summary>
 
+
+
+
+
+
+
+  
+</details>
 
 
 
