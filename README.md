@@ -426,6 +426,18 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 <details>
 <summary>Installing Remote Access Service (RAS)</summary>
 
+## Installing RAS
+
+  - In Server Manager, click `Add Roles and Features`, then click `Next` on "Before you begin".
+
+<img width="1463" height="947" alt="RAS" src="https://github.com/user-attachments/assets/f40eae19-1239-4729-a4b3-3faba7812624" />
+
+<p align="center">
+<img width="787" height="558" alt="BYB" src="https://github.com/user-attachments/assets/40ab290b-9437-419e-acaf-2409fc5068ea" />
+<p/>
+
+
+
   
 </details>
 
