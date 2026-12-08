@@ -297,6 +297,128 @@ Configuring a static IP on the domain controller's internal NIC provides DNS, DH
   
 </details>
 
+## Configuring Remote Access Service (RAS) & Network Address Translation (NAT) 
+
+Remote Access Service (RAS) is a Windows Server feature that enables remote users to connect to a local area network (LAN) over the internet. These tasks are handled by the Routing and Remote Access Service (RRAS) role in this Windows Server, which may concurrently manage NAT for internal network internet sharing and VPN connections for remote access. While Network Address Translation (NAT) is a technique that maps several private IP addresses to a single public IP address so that internal devices can share a single internet connection, this feature is extended for cloud and datacenter settings by RAS Gateway, which supports BGP-based dynamic routing and multitenant situations.
+
+<details>
+<summary>Installing Remote Access Service (RAS)</summary>
+
+## Installing RAS
+
+  - In Server Manager, click "Add Roles and Features", then click `Next` on "Before you begin".
+
+<img width="1463" height="947" alt="RAS" src="https://github.com/user-attachments/assets/f40eae19-1239-4729-a4b3-3faba7812624" />
+
+<p align="center">
+<img width="787" height="558" alt="BYB" src="https://github.com/user-attachments/assets/40ab290b-9437-419e-acaf-2409fc5068ea" />
+<p/>
+
+  - Select "Role-based or feature-based installation", then click `Next`.
+
+<p align="center">
+<img width="784" height="557" alt="SIT" src="https://github.com/user-attachments/assets/f14ded64-cdba-48e0-9163-61b6bbe08d56" />
+<p/>
+
+  - Select "Select a server from the server pool", then click `Next`.
+
+<p align="center">
+<img width="787" height="561" alt="SDS" src="https://github.com/user-attachments/assets/b42f8918-5ca3-48d2-8f1d-1d6071dd50d9" />
+<p/>
+
+  - For the Role, select "Remote Access", then click `Next`.
+
+<p align="center">
+<img width="789" height="563" alt="SSR" src="https://github.com/user-attachments/assets/5b85e8de-3a13-4c8d-b5c9-1c790c62f2b3" />
+<p/>
+
+  - On the "Select features" and "Remote Access" pages, leave everything as is, then click `Next`.
+
+<p align="center">
+<img width="788" height="561" alt="SF" src="https://github.com/user-attachments/assets/003962e9-fb27-4ba0-bcd6-9ca98da7f38c" />
+<p/>
+
+<p align="center">
+<img width="786" height="561" alt="RS" src="https://github.com/user-attachments/assets/8178fb67-a5aa-4078-827c-178d94637c23" />
+<p/>
+
+  - Select "DirectAccess and VPN (RAS)", then click `Add Feature`, then click "Routing", then `Next`.
+
+<p align="center">
+<img width="787" height="563" alt="SRS" src="https://github.com/user-attachments/assets/be202c1a-1bc0-4264-aee5-a71bf220a737" />
+<p/>
+
+<p align="center">
+<img width="419" height="436" alt="VPN RAS" src="https://github.com/user-attachments/assets/4c131dd6-61fd-4569-965a-27eef4698bd3" />
+<p/>
+
+  - Now leave "Web Server Role" and "Select role services" as is, then click `Next`.
+
+<p align="center">
+<img width="786" height="561" alt="WSR" src="https://github.com/user-attachments/assets/2e71245d-ea05-4ccf-9bb4-0419b1aae88d" />
+<p/>
+
+<p align="center">
+<img width="788" height="561" alt="SRS1" src="https://github.com/user-attachments/assets/ab0e5dfa-5d8a-4f7c-98e0-719c2d8d7d9f" />
+<p/>
+
+  - Click `Install`; you can safely close the window or wait until the process is complete, then click `Close`.
+
+<p align="center">
+<img width="789" height="561" alt="CIS" src="https://github.com/user-attachments/assets/46d63f5f-0a78-45d7-8818-11686a3039c4" />
+<p/>
+
+<p align="center">
+<img width="785" height="561" alt="IP1" src="https://github.com/user-attachments/assets/a4d12d9a-9301-450c-ab82-b8a06717e93f" />
+<p/>
+  
+</details>
+
+<details>
+  <summary>Configure Network Address Translation (NAT)</summary>
+
+ - In Server Manager, click on `Tools`, then click `Routing and Remote Access` on "Before you begin".
+
+<img width="1466" height="955" alt="R RA" src="https://github.com/user-attachments/assets/a79a0789-8e4d-40ef-a23a-d0a12e4e4ebb" />
+
+  - Now right-click the domain controller (DC1), then click `Configure and Enable Routing and Remote Access`.
+
+<p align="center">
+<img width="622" height="446" alt="R RS1" src="https://github.com/user-attachments/assets/f14c9f69-881e-4593-bc63-c73002110d90" />
+<p/>
+
+  - When the setup wizard appears, click `Next`.
+
+<p align="center">
+<img width="503" height="424" alt="Wizard" src="https://github.com/user-attachments/assets/2e9f3556-bf90-4fe5-929b-e1b397f90c3e" />
+<p/>
+
+  - Select "Network address translation", then click `Next`.
+
+<p align="center">
+<img width="503" height="423" alt="Config NAT" src="https://github.com/user-attachments/assets/71fbc066-b2ca-4d52-b7d8-36c5ff61d659" />
+<p/>
+
+  - Select "Use this Public Interface to connect to the Internet", then select the "Internet" adapter that we renamed in the Configuring A Static IP section. Then click `Next`.
+
+<p align="center">
+<img width="502" height="421" alt="NAT IC" src="https://github.com/user-attachments/assets/80d75989-4b7b-4c31-b558-3af955b6be2a" />
+<p/>
+
+  - Finally, click `Finish`.
+
+<p align="center">
+<img width="503" height="420" alt="SRAM" src="https://github.com/user-attachments/assets/06533608-5bdc-4621-a4fd-3a0209ff42d2" />
+<p/>
+
+  - Now the DC1 is up and configured.
+
+<p align="center">
+<img width="621" height="442" alt="DC1 R" src="https://github.com/user-attachments/assets/b83e16e8-2248-4f89-8abf-f212bf917e1e" />
+<p/>
+  
+</details>
+
 ## Active Directory Users and Computers
 
 System administrators utilize the Microsoft Management Console (MMC) snap-in Active Directory Users and Computers (ADUC) to manage users, groups, computers, and organizational units (OUs), among other essential Active Directory objects.
@@ -419,127 +541,7 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 
 </details>
 
-## Configuring Remote Access Service (RAS) & Network Address Translation (NAT) 
 
-Remote Access Service (RAS) is a Windows Server feature that enables remote users to connect to a local area network (LAN) over the internet. These tasks are handled by the Routing and Remote Access Service (RRAS) role in this Windows Server, which may concurrently manage NAT for internal network internet sharing and VPN connections for remote access. While Network Address Translation (NAT) is a technique that maps several private IP addresses to a single public IP address so that internal devices can share a single internet connection, this feature is extended for cloud and datacenter settings by RAS Gateway, which supports BGP-based dynamic routing and multitenant situations.
-
-<details>
-<summary>Installing Remote Access Service (RAS)</summary>
-
-## Installing RAS
-
-  - In Server Manager, click "Add Roles and Features", then click `Next` on "Before you begin".
-
-<img width="1463" height="947" alt="RAS" src="https://github.com/user-attachments/assets/f40eae19-1239-4729-a4b3-3faba7812624" />
-
-<p align="center">
-<img width="787" height="558" alt="BYB" src="https://github.com/user-attachments/assets/40ab290b-9437-419e-acaf-2409fc5068ea" />
-<p/>
-
-  - Select "Role-based or feature-based installation", then click `Next`.
-
-<p align="center">
-<img width="784" height="557" alt="SIT" src="https://github.com/user-attachments/assets/f14ded64-cdba-48e0-9163-61b6bbe08d56" />
-<p/>
-
-  - Select "Select a server from the server pool", then click `Next`.
-
-<p align="center">
-<img width="787" height="561" alt="SDS" src="https://github.com/user-attachments/assets/b42f8918-5ca3-48d2-8f1d-1d6071dd50d9" />
-<p/>
-
-  - For the Role, select "Remote Access", then click `Next`.
-
-<p align="center">
-<img width="789" height="563" alt="SSR" src="https://github.com/user-attachments/assets/5b85e8de-3a13-4c8d-b5c9-1c790c62f2b3" />
-<p/>
-
-  - On the "Select features" and "Remote Access" pages, leave everything as is, then click `Next`.
-
-<p align="center">
-<img width="788" height="561" alt="SF" src="https://github.com/user-attachments/assets/003962e9-fb27-4ba0-bcd6-9ca98da7f38c" />
-<p/>
-
-<p align="center">
-<img width="786" height="561" alt="RS" src="https://github.com/user-attachments/assets/8178fb67-a5aa-4078-827c-178d94637c23" />
-<p/>
-
-  - Select "DirectAccess and VPN (RAS)", then click `Add Feature`, then click "Routing", then `Next`.
-
-<p align="center">
-<img width="787" height="563" alt="SRS" src="https://github.com/user-attachments/assets/be202c1a-1bc0-4264-aee5-a71bf220a737" />
-<p/>
-
-<p align="center">
-<img width="419" height="436" alt="VPN RAS" src="https://github.com/user-attachments/assets/4c131dd6-61fd-4569-965a-27eef4698bd3" />
-<p/>
-
-  - Now leave "Web Server Role" and "Select role services" as is, then click `Next`.
-
-<p align="center">
-<img width="786" height="561" alt="WSR" src="https://github.com/user-attachments/assets/2e71245d-ea05-4ccf-9bb4-0419b1aae88d" />
-<p/>
-
-<p align="center">
-<img width="788" height="561" alt="SRS1" src="https://github.com/user-attachments/assets/ab0e5dfa-5d8a-4f7c-98e0-719c2d8d7d9f" />
-<p/>
-
-  - Click `Install`; you can safely close the window or wait until the process is complete, then click `Close`.
-
-<p align="center">
-<img width="789" height="561" alt="CIS" src="https://github.com/user-attachments/assets/46d63f5f-0a78-45d7-8818-11686a3039c4" />
-<p/>
-
-<p align="center">
-<img width="785" height="561" alt="IP1" src="https://github.com/user-attachments/assets/a4d12d9a-9301-450c-ab82-b8a06717e93f" />
-<p/>
-  
-</details>
-
-<details>
-  <summary>Configure Network Address Translation (NAT)</summary>
-
- - In Server Manager, click on `Tools`, then click `Routing and Remote Access` on "Before you begin".
-
-<img width="1466" height="955" alt="R RA" src="https://github.com/user-attachments/assets/a79a0789-8e4d-40ef-a23a-d0a12e4e4ebb" />
-
-  - Now right-click the domain controller (DC1), then click `Configure and Enable Routing and Remote Access`.
-
-<p align="center">
-<img width="622" height="446" alt="R RS1" src="https://github.com/user-attachments/assets/f14c9f69-881e-4593-bc63-c73002110d90" />
-<p/>
-
-  - When the setup wizard appears, click `Next`.
-
-<p align="center">
-<img width="503" height="424" alt="Wizard" src="https://github.com/user-attachments/assets/2e9f3556-bf90-4fe5-929b-e1b397f90c3e" />
-<p/>
-
-  - Select "Network address translation", then click `Next`.
-
-<p align="center">
-<img width="503" height="423" alt="Config NAT" src="https://github.com/user-attachments/assets/71fbc066-b2ca-4d52-b7d8-36c5ff61d659" />
-<p/>
-
-  - Select "Use this Public Interface to connect to the Internet", then select the "Internet" adapter that we renamed in the Configuring A Static IP section. Then click `Next`.
-
-<p align="center">
-<img width="502" height="421" alt="NAT IC" src="https://github.com/user-attachments/assets/80d75989-4b7b-4c31-b558-3af955b6be2a" />
-<p/>
-
-  - Finally, click `Finish`.
-
-<p align="center">
-<img width="503" height="420" alt="SRAM" src="https://github.com/user-attachments/assets/06533608-5bdc-4621-a4fd-3a0209ff42d2" />
-<p/>
-
-  - Now the DC1 is up and configured.
-
-<p align="center">
-<img width="621" height="442" alt="DC1 R" src="https://github.com/user-attachments/assets/b83e16e8-2248-4f89-8abf-f212bf917e1e" />
-<p/>
-  
-</details>
 
 
 
