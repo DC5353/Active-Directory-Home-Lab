@@ -4,8 +4,9 @@
 # This Active Directory project is a work in progress and will be updated as I continue building it.
 To practice and demonstrate fundamental systems administration skills, I built a virtualized Windows domain environment from scratch using **VirtualBox**. With a **Windows Server 2022** domain controller that additionally offers DHCP and NAT routing for a separate internal network, the lab simulates a small business network (`itcorp.com`). It demonstrates core IT administration skills, including group policy configuration, user account management, and basic troubleshooting methods, designed to mimic real-world situations.
 
+<p align="center">
 <img width="761" height="897" alt="Home Lab D drawio" src="https://github.com/user-attachments/assets/21b756f4-a5cf-420c-86ac-1559cae4447a" />
-
+<p/>
 
 ## VirtualBox - Initial Steps to Get Started
 <details>
