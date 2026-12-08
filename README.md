@@ -428,13 +428,36 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 
 ## Installing RAS
 
-  - In Server Manager, click `Add Roles and Features`, then click `Next` on "Before you begin".
+  - In Server Manager, click "Add Roles and Features", then click `Next` on "Before you begin".
 
 <img width="1463" height="947" alt="RAS" src="https://github.com/user-attachments/assets/f40eae19-1239-4729-a4b3-3faba7812624" />
 
 <p align="center">
 <img width="787" height="558" alt="BYB" src="https://github.com/user-attachments/assets/40ab290b-9437-419e-acaf-2409fc5068ea" />
 <p/>
+
+  - Select "Role-based or feature-based installation", then click `Next`.
+
+<img width="784" height="557" alt="SIT" src="https://github.com/user-attachments/assets/f14ded64-cdba-48e0-9163-61b6bbe08d56" />
+
+  - Select "Select a server from the server pool", then click `Next`.
+
+<img width="787" height="561" alt="SDS" src="https://github.com/user-attachments/assets/b42f8918-5ca3-48d2-8f1d-1d6071dd50d9" />
+
+  - For the Role, select "Remote Access", then click `Next`.
+
+<img width="789" height="563" alt="SSR" src="https://github.com/user-attachments/assets/5b85e8de-3a13-4c8d-b5c9-1c790c62f2b3" />
+
+  - On the "Select features" and "Remote Access" page, leave everything as is, then click `Next`.
+
+<img width="788" height="561" alt="SF" src="https://github.com/user-attachments/assets/003962e9-fb27-4ba0-bcd6-9ca98da7f38c" />
+
+<img width="786" height="561" alt="RS" src="https://github.com/user-attachments/assets/8178fb67-a5aa-4078-827c-178d94637c23" />
+
+
+
+
+
 
 
 
