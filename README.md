@@ -503,10 +503,6 @@ Next, input a password, uncheck "User must change password at next logon", and c
 
 <img width="1465" height="950" alt="Other user" src="https://github.com/user-attachments/assets/a2f12b21-d3f8-44d8-a226-21bf58ec9ce6" />
 
-</details>    
-
-
-
 For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real scenario. 
 
   - To start in the Server Manager dashboard, navigate to `Tools` > `Active Directory Users and Computers`. Now right-click `ITCrop.com` > `New` > `Organizational Unit`.
