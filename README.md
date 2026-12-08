@@ -28,7 +28,7 @@ To practice and demonstrate fundamental systems administration skills, I built a
 
 
 # What is an ISO file?
-An ISO file is an uncompressed, sector-by-sector digital replica of optical discs (CDs, DVDs, or Blu-rays) that serve as virtual installation media for virtual machines. In this use scenario, I'm mounting these ISO files and booting from them using VirtualBox virtualization software, much like you would with a real PC, laptop, or disk.
+An ISO file is an uncompressed, sector-by-sector digital replica of optical discs (CDs, DVDs, or Blu-rays) that serve as virtual installation media for virtual machines. In this scenario, I'm mounting these ISO files and booting from them in VirtualBox, much like you would with a real PC, laptop, or disk.
 
 # 3. Creating a new virtual machine
  - To start creating a new virtual machine, open VirtualBox and click `"New"`.
@@ -50,7 +50,7 @@ An ISO file is an uncompressed, sector-by-sector digital replica of optical disc
  - There are a lot of settings changes you can make to make your project easier for yourself, and I will walk you through them.
 
 **General**
- - In the `General tab`, go to `Features` in Shared Clipboard & Drag-and-Drop, and set it to Bidirectional. This feature allows you to go back and forth between your PC/Laptop and the VM while being able to copy and paste & Drag-and-Drop files.
+ - In the `General tab`, go to `Features` in Shared Clipboard & Drag-and-Drop, and set it to Bidirectional. This feature lets you go back and forth between your PC/Laptop and the VM, and copy and paste & Drag-and-Drop files.
 
 <img width="776" height="515" alt="VM Features" src="https://github.com/user-attachments/assets/ceb84d13-3db9-47b5-a6f1-8c40666ac492" />
 
@@ -422,6 +422,11 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 
 Remote Access Service (RAS) is a Windows Server feature that enables remote users to connect to a local area network (LAN) over the internet. These tasks are handled by the Routing and Remote Access Service (RRAS) role in this Windows Server, which may concurrently manage NAT for internal network internet sharing and VPN connections for remote access. While Network Address Translation (NAT) is a technique that maps several private IP addresses to a single public IP address so that internal devices can share a single internet connection, this feature is extended for cloud and datacenter settings by RAS Gateway, which supports BGP-based dynamic routing and multitenant situations.
 
+<details>
+<summary>Installing Remote Access Service (RAS)</summary>
+
+  
+</details>
 
 
 
