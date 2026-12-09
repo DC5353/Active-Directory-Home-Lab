@@ -1,7 +1,9 @@
-# ----- Edit these variables for your own use case ----- #
-$PASSWORD_FOR_USERS = "Password1"
-$OU_NAME            = "Sales"
-$USER_FIRST_LAST_LIST = Get-Content ".\Names.txt"
+$OU_NAME              = "Sales"
+$USER_FIRST_LAST_LIST = Get-Content ".\Names.txt" | Where-Object { $_.Trim() }
+$domain               = (Get-ADDomain).DNSRoot
+$PASSWORD_FOR_USERS   = "Gr33n!Lamp#Winter47"
+$password             = ConvertTo-SecureString $PASSWORD_FOR_USERS -AsPlainText -Force
+$ou                   = (Get-ADOrganizationalUnit -Filter "Name -eq '$OU_NAME'").DistinguishedName
 # ------------------------------------------------------- #
 
 $password = ConvertTo-SecureString $PASSWORD_FOR_USERS -AsPlainText -Force
