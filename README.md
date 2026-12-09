@@ -67,7 +67,7 @@ An ISO file is an uncompressed, sector-by-sector digital replica of optical disc
 **Network**
  - Moving on to the `Network tab`, since the network adapter is already enabled on `Adapter 1`, go to `Adapter 2`, enable it, and attach an `internal Network` card.
 
- **Note** `- The lab uses an isolated internal network so the domain controller can provide DHCP and DNS without conflicting with my home network. Because that network has no direct route to the internet, I configured RAS/NAT on the domain controller. It translates client traffic from the internal NIC out through the Internet NIC, giving domain clients internet access while keeping them isolated.`
+ **Note:** `The lab uses an isolated internal network so the domain controller can provide DHCP and DNS without conflicting with my home network. Because that network has no direct route to the internet, I configured RAS/NAT on the domain controller. It translates client traffic from the internal NIC out through the Internet NIC, giving domain clients internet access while keeping them isolated.`
 
 <img width="772" height="505" alt="Network A" src="https://github.com/user-attachments/assets/6e5d02ba-a934-42f9-b347-7b083e4acd26" />
 
