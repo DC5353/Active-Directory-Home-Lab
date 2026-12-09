@@ -155,7 +155,7 @@ Windows will then begin the installation process & restart itself.
 
 The primary server function in Microsoft's Active Directory platform that offers directory services, authentication, and authorization for Windows domain networks is called Active Directory Domain Services (AD DS). It serves as a centralized, hierarchical database that stores access rights and security policies for network objects such as users, groups, machines, and devices. To add AD DS, use Server Manager to add the role, configure it as the principal domain controller, and set up the domain itcorp.com or your own domain name to install AD DS. In the lab setting, this stage lays the groundwork for centralized management and security.
 
-**Note:** `Windows Server 2019 does not include DNS; DNS is a separate server role, but it is automatically installed when you promote a server to a domain controller. Active Directory relies heavily on DNS SRV records to let clients locate domain controllers, so DNS is a standard component of a domain controller. Windows Server 2022 automatically installs and configures a DNS server`
+**Note:** `Windows Server 2019 does not include DNS; DNS is a separate server role, but it is automatically installed when you promote a server to a domain controller. Active Directory relies heavily on DNS SRV records to let clients locate domain controllers, so DNS is a standard component of a domain controller. Windows Server 2022 automatically installs and configures a DNS server.`
 
   
 <details>
