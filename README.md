@@ -454,15 +454,30 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 <img width="788" height="563" alt="DHCP" src="https://github.com/user-attachments/assets/7f0907a0-6c1f-4da4-8e23-abeca2982a49" />
 <p/>
 
+<p align="center">
+<img width="417" height="422" alt="DHCP S" src="https://github.com/user-attachments/assets/628cf5a1-513f-41fb-ba3e-9b4f24a91547" />
+<p/>
 
+  - On the "Select features" and "Remote Access" pages, leave everything as is, then click `Next`.
 
+<p align="center">
+<img width="788" height="561" alt="SF" src="https://github.com/user-attachments/assets/003962e9-fb27-4ba0-bcd6-9ca98da7f38c" />
+<p/>
 
+  - For the "DHCP Server" and "confirmation" pages, click `Next`, then `Install`; you can safely close the window or wait until the process is complete, then click `Close`.
 
+<p align="center">
+<img width="786" height="561" alt="DHCP W" src="https://github.com/user-attachments/assets/f8a64326-0a4e-4d83-9663-7a391c64f145" />
+<p/>
 
+<p align="center">
+<img width="788" height="563" alt="C DHCP" src="https://github.com/user-attachments/assets/62422054-e23b-46f6-8416-65e8474d4ed9" />
+<p/>
 
+<p align="center">
+<img width="787" height="562" alt="Install DHCP" src="https://github.com/user-attachments/assets/41af2904-5e40-47db-8447-70c5491c811d" />
+<p/>
 
-
-  
 </details>
  
 ## Active Directory Users and Computers
