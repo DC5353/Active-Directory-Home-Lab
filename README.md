@@ -481,7 +481,7 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 </details>
 
 <details>
-  <summary>The DHCP Scope</summary>
+  <summary>DHCP Scope</summary>
 
 
 
