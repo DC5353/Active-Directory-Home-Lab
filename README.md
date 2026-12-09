@@ -419,6 +419,18 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
   
 </details>
 
+## Dynamic Host Configuration Protocol (DHCP)
+
+Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses and network settings to devices on a network. On the domain controller, the DHCP scope (172.50.0.100-200) has the subnet mask 255.255.255.0, the default gateway 172.50.0.1, and the DNS server 172.50.0.1. When the Windows 10 clients connect to the internal network, they automatically receive an address and settings, which lets them find the domain and reach the internet through NAT.
+
+<details>
+  <summary>Configuring DHCP</summary>
+
+
+
+  
+</details>
+ 
 ## Active Directory Users and Computers
 
 System administrators utilize the Microsoft Management Console (MMC) snap-in Active Directory Users and Computers (ADUC) to manage users, groups, computers, and organizational units (OUs), among other essential Active Directory objects.
@@ -503,6 +515,10 @@ Next, input a password, uncheck "User must change password at next logon", and c
 
 <img width="1465" height="950" alt="Other user" src="https://github.com/user-attachments/assets/a2f12b21-d3f8-44d8-a226-21bf58ec9ce6" />
 
+</details>
+  
+<details>
+<summary>Creating Department Organizational Units</summary>
 For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real scenario. 
 
   - To start in the Server Manager dashboard, navigate to `Tools` > `Active Directory Users and Computers`. Now right-click `ITCrop.com` > `New` > `Organizational Unit`.
@@ -535,20 +551,7 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 </details>
 
 
-## Dynamic Host Configuration Protocol (DHCP)
 
-Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses and network settings to devices on a network. On the domain controller, the DHCP scope (172.50.0.100-200) has the subnet mask 255.255.255.0, the default gateway 172.50.0.1, and the DNS server 172.50.0.1. When the Windows 10 clients connect to the internal network, they automatically receive an address and settings, which lets them find the domain and reach the internet through NAT.
-
-<details>
-  <summary>Configuring DHCP</summary>
-
-
-
-  
-</details>
-  
-<details>
-<summary>Creating Department Organizational Units</summary>
 
 
 
