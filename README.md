@@ -540,8 +540,7 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 <img width="518" height="427" alt="c" src="https://github.com/user-attachments/assets/a2f44bf9-7611-463a-b740-018e04a41f3d" />
 <p/>
 
-  - The ITCorp.com domain is already there; however, the DNS is not there because the DNS was manually set to nothing, or removed, on the adapter. This is common on a domain controller, where the DNS is set to 127.0.0.1 on the internal NIC and cleared on the external one.
-VirtualBox's NAT DHCP didn't pass along DNS. It normally hands out 10.0.2.3, but it can fail when the host's own DNS is unusual (VPN, odd router settings). So for now just click `Next`.
+  - The ITCorp.com domain is already there, and the DNS; click `Next`.
 
 <p align="center">
 <img width="517" height="429" alt="fu" src="https://github.com/user-attachments/assets/56032dc8-904b-4a6d-807f-a9d704ce5c64" />
