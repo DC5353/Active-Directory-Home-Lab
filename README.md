@@ -377,7 +377,7 @@ Remote Access Service (RAS) is a Windows Server feature that enables remote user
 <details>
   <summary>Configure Network Address Translation (NAT)</summary>
 
- - In Server Manager, click on `Tools`, then click `Routing and Remote Access` on "Before you begin".
+ - In Server Manager, click on `Tools`, then click `Routing and Remote Access`.
 
 <img width="1466" height="955" alt="R RA" src="https://github.com/user-attachments/assets/a79a0789-8e4d-40ef-a23a-d0a12e4e4ebb" />
 
@@ -481,18 +481,46 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 </details>
 
 <details>
-  <summary>configuring DHCP Scope</summary>
+  <summary>Configuring DHCP Scope</summary>
 
+## Configuring The DHCP Scope
 
+  - In Server Manager, click on `Tools`, then click `DHCP`.
 
+<img width="1466" height="948" alt="DHCP set" src="https://github.com/user-attachments/assets/1ff6838e-6dbf-45ac-81da-487405aeedfe" />
 
+  - Expand "itcrop.com" to view the IPv4 and IPv6.
 
+<p align="center">
+<img width="868" height="403" alt="p" src="https://github.com/user-attachments/assets/252d83d9-1789-4ce1-b45b-9926233c9285" />
+<p/>
 
+  - Now right-click IPv4, click `New Scope`, then click `Next`.
 
+<p align="center">
+<img width="895" height="467" alt="d" src="https://github.com/user-attachments/assets/02e1b578-9690-4782-9264-d660f63ca3cf" />
+<p/>
 
+  - Name the scope "172.50.0.100-200", then click `Next`.
 
+<p align="center">
+<img width="520" height="427" alt="q" src="https://github.com/user-attachments/assets/23144d6a-ef05-4a08-9517-672b0815b492" />
+<p/>
 
+  - For the IP Range, enter:
+    - Start IP Address to 172.50.0.100
+    - End IP Address to 172.50.0.200
+    - Set the length to 24 so the subnet mask is 255.255.255.0
 
+<p align="center">
+<img width="518" height="428" alt="e" src="https://github.com/user-attachments/assets/17e8a606-0169-4570-a38a-8e08635b56b2" />
+<p/>
+
+  - As of now, leave "exclusions and delay" empty and click `Next`.
+
+<p align="center">
+<img width="519" height="430" alt="r" src="https://github.com/user-attachments/assets/13f90e20-2d31-4d34-9d2f-b7bab0d8dbf6" />
+<p/>
 
 
 
