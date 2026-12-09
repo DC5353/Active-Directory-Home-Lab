@@ -522,6 +522,42 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 <img width="519" height="430" alt="r" src="https://github.com/user-attachments/assets/13f90e20-2d31-4d34-9d2f-b7bab0d8dbf6" />
 <p/>
 
+  - For the "lease duration", leave it at 8 days, and then click `Next`.
+
+<p align="center">
+<img width="517" height="425" alt="m" src="https://github.com/user-attachments/assets/4e3daf26-beb5-40f4-bd9b-c6fd528fb828" />
+<p/>
+
+  - On "Configure DHCP Options", select "Yes, I want to configure these options now", then click `Next`.
+
+<p align="center">
+<img width="521" height="425" alt="t" src="https://github.com/user-attachments/assets/dda7866f-d98f-443f-9ac2-4d7586549e53" />
+<p/>
+
+  - Enter the IP address of the Domain Controller, click Add, and then click `Next`, because the clients will utilize the Internal NIC of the Domain Controller as the default gateway.
+
+<p align="center">
+<img width="518" height="427" alt="c" src="https://github.com/user-attachments/assets/a2f44bf9-7611-463a-b740-018e04a41f3d" />
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
