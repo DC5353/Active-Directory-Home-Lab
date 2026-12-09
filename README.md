@@ -540,20 +540,24 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 <img width="518" height="427" alt="c" src="https://github.com/user-attachments/assets/a2f44bf9-7611-463a-b740-018e04a41f3d" />
 <p/>
 
+  - The ITCorp.com domain is already there; however, the DNS is not there because the DNS was manually set to nothing, or removed, on the adapter. This is common on a domain controller, where the DNS is set to 127.0.0.1 on the internal NIC and cleared on the external one.
+VirtualBox's NAT DHCP didn't pass along DNS. It normally hands out 10.0.2.3, but it can fail when the host's own DNS is unusual (VPN, odd router settings). So for now just click `Next`.
 
+<p align="center">
+<img width="517" height="429" alt="fu" src="https://github.com/user-attachments/assets/56032dc8-904b-4a6d-807f-a9d704ce5c64" />
+<p/>
 
+  - Skip "WINS Server", and click `Next`.
 
+<p align="center">
+<img width="515" height="429" alt="WINS" src="https://github.com/user-attachments/assets/1e62b189-2692-46db-8ad1-a0bd7983994f" />
+<p/>
 
+  - Make sure "Yes, I want to activate this scope now" is selected, then click `Next` and `Finish`.
 
-
-
-
-
-
-
-
-
-
+<p align="center">
+<img width="520" height="427" alt="v" src="https://github.com/user-attachments/assets/d22396cb-0984-4c98-a3dd-68ac92b37b9c" />
+<p/>
 
 
 
