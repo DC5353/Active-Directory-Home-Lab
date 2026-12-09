@@ -479,6 +479,39 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 <p/>
 
 </details>
+
+<details>
+  <summary>The DHCP Scope</summary>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</details>
+
+
+
+
+
+
+
+
+
+
  
 ## Active Directory Users and Computers
 
