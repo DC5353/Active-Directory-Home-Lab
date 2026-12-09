@@ -426,6 +426,40 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
 <details>
   <summary>Configuring DHCP</summary>
 
+## Installing DHCP
+
+  - In Server Manager, click "Add Roles and Features", then click `Next` on "Before you begin".
+
+<img width="1463" height="947" alt="RAS" src="https://github.com/user-attachments/assets/f40eae19-1239-4729-a4b3-3faba7812624" />
+
+<p align="center">
+<img width="787" height="558" alt="BYB" src="https://github.com/user-attachments/assets/40ab290b-9437-419e-acaf-2409fc5068ea" />
+<p/>
+
+  - Select "Role-based or feature-based installation", then click `Next`.
+
+<p align="center">
+<img width="784" height="557" alt="SIT" src="https://github.com/user-attachments/assets/f14ded64-cdba-48e0-9163-61b6bbe08d56" />
+<p/>
+
+  - Select "Select a server from the server pool", then click `Next`.
+
+<p align="center">
+<img width="787" height="561" alt="SDS" src="https://github.com/user-attachments/assets/b42f8918-5ca3-48d2-8f1d-1d6071dd50d9" />
+<p/>
+
+ - For the Role, select "DHCP Server", then click `Add Features`, then `Next`.
+
+<p align="center">
+<img width="788" height="563" alt="DHCP" src="https://github.com/user-attachments/assets/7f0907a0-6c1f-4da4-8e23-abeca2982a49" />
+<p/>
+
+
+
+
+
+
+
 
 
   
