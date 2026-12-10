@@ -682,7 +682,15 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 
 </details>
 
+<details>
+  <summary>Adding users with a script</summary>
 
+
+
+
+
+  
+</details>
 
 
 
