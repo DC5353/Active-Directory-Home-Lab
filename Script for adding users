@@ -7,7 +7,7 @@ $ou                   = (Get-ADOrganizationalUnit -Filter "Name -eq '$OU_NAME'")
 # ------------------------------------------------------- #
 
 $password = ConvertTo-SecureString $PASSWORD_FOR_USERS -AsPlainText -Force
-#New-ADOrganizationalUnit -Name _USERS -ProtectedFromAccidentalDeletion $false
+#New-ADOrganizationalUnit -Name USERS -ProtectedFromAccidentalDeletion $false
 $ou       = (Get-ADOrganizationalUnit -Filter "Name -eq '$OU_NAME'").DistinguishedName
 
 foreach ($n in $USER_FIRST_LAST_LIST) {
