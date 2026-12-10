@@ -6,8 +6,6 @@ $password             = ConvertTo-SecureString $PASSWORD_FOR_USERS -AsPlainText 
 $ou                   = (Get-ADOrganizationalUnit -Filter "Name -eq '$OU_NAME'").DistinguishedName
 # ------------------------------------------------------- #
 
-#New-ADOrganizationalUnit -Name USERS -ProtectedFromAccidentalDeletion $false
-
 foreach ($n in $USER_FIRST_LAST_LIST) {
     $first    = $n.Split(" ")[0]
     $last     = $n.Split(" ")[1]
