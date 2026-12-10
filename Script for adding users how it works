@@ -1,14 +1,6 @@
-How it works, in short
-Gather inputs (names file, domain, OU, password).
+How it works, in short: it gathers inputs (name, file, domain, OU, password). 
 For each name, derive first/last/username.
 Call New-ADUser with those attributes to create the account.
-Things to watch for (good interview and exam material)
-Requires the ActiveDirectory module (RSAT) and rights to create users in that OU.
-Hardcoded password in plain text: fine for a lab, but a security risk in production. Safer options are Read-Host -AsSecureString or generating random passwords.
-Assumes exactly "First Last": a middle name or a name like "Mary Ann Lee" breaks it, since [1] would grab the wrong piece. A name with only one word makes $last null, which causes errors.
-Duplicate usernames: two people named "John Smith", or "Jane Smith" and "John Smith" (both jsmith), will fail on the second one because SamAccountName must be unique.
-OU lookup assumes one match: if two OUs are named "Sales", $ou becomes an array and -Path will fail. If none exists, $ou is null and the command errors.
-No error handling: there's no try/catch, so failures just print errors and the loop continues.
 
 
 This PowerShell script bulk-creates Active Directory user accounts. It reads a list of full names from a text file, then creates one enabled AD user per name in the Sales OU, all with the same temporary password that must be changed at first logon.
