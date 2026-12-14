@@ -685,9 +685,15 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 <details>
   <summary>Adding users with a script</summary>
 
-## Adding Users 
+## How to add Users 
 
+To add multiple users, navigate to `Active Directory Users and Computers` to see your Organizational Units (OU) names.
 
+<p align="center">
+<img width="753" height="532" alt="OUz" src="https://github.com/user-attachments/assets/41d27989-1588-4f5d-8317-965c326d375c" />
+<p/>
+
+In this example, it will use the OU "HR". 
 
 
 
