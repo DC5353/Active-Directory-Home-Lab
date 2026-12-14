@@ -727,6 +727,29 @@ Now, because I did "Sales" already with "Names.txt", I will be changing $OU_NAME
 
 <img width="1298" height="788" alt="Change" src="https://github.com/user-attachments/assets/e19e2282-63bf-483e-96c8-cfc3fefcd481" />
 
+In the blue text: PS C:\Users\Administrator>. Type "Set-ExecutionPolicy Unrestricted", then click "Yes to all"
+
+<img width="1463" height="948" alt="2" src="https://github.com/user-attachments/assets/eaa3012b-72f3-49a7-af82-670aadc086f9" />
+
+Now type in "cd 'C:\Users\Administrator\Desktop\Mass Users'". Then type "ls" to view what's in the folder.
+
+<img width="1304" height="794" alt="3" src="https://github.com/user-attachments/assets/e84a5321-81f5-4bca-beb8-3219c17127b2" />
+
+Now run the Script by clicking the green play button.
+
+<img width="1303" height="791" alt="4" src="https://github.com/user-attachments/assets/66ddef33-2527-41d0-9040-3a4e37b512c2" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
