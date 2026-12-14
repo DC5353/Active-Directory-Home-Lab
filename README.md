@@ -687,7 +687,7 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 
 ## How to add Users 
 
-To add multiple users, navigate to `Active Directory Users and Computers` to see your Organizational Units (OU) names.
+To add multiple users, navigate to `Active Directory Users and Computers` to see your Organizational Unit (OU) names.
 
 <p align="center">
 <img width="753" height="532" alt="OUz" src="https://github.com/user-attachments/assets/41d27989-1588-4f5d-8317-965c326d375c" />
@@ -695,7 +695,31 @@ To add multiple users, navigate to `Active Directory Users and Computers` to see
 
 In this example, it will use the OU "HR". 
 
+<p align="center">
 <img width="755" height="530" alt="HR1" src="https://github.com/user-attachments/assets/b65fbe7e-269d-405e-8091-b837b037f85a" />
+<p/>
+
+Now create a folder on the desktop called "Mass Users" by right-clicking the desktop, then pressing `New`, then `Folder`. This will house the script and names.
+
+<img width="1455" height="952" alt="Mass U" src="https://github.com/user-attachments/assets/ab45b66b-89b2-473f-9627-a6f1aed57f8b" />
+
+In this GitHub repository, download or copy & paste the script and names.
+
+<p align="center">
+<img width="268" height="168" alt="Script   N" src="https://github.com/user-attachments/assets/acd5e671-1a68-40f4-bd26-5b3923dac718" />
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
   
