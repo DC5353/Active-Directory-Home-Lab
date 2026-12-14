@@ -565,7 +565,7 @@ Dynamic Host Configuration Protocol (DHCP) automatically assigns IP addresses an
  
 ## Active Directory Users and Computers
 
-System administrators utilize the Microsoft Management Console (MMC) snap-in Active Directory Users and Computers (ADUC) to manage users, groups, computers, and organizational units (OUs), among other essential Active Directory objects.
+System administrators use the Microsoft Management Console (MMC) Active Directory Users and Computers (ADUC) snap-in to manage users, groups, computers, and organizational units (OUs), among other essential Active Directory objects.
 
 <details>
 <summary>Creating Organizational Units (OUs) and an Admin Account</summary>
@@ -593,7 +593,7 @@ System administrators utilize the Microsoft Management Console (MMC) snap-in Act
 <img width="966" height="611" alt="Users" src="https://github.com/user-attachments/assets/006bcb61-9882-44dc-b40a-75d03a1181cf" />
 <p/>
 
-For the user, input your own name to simplify the process, then click `Next`.
+To simplify the process, enter your name, then click `Next`.
 
 <p align="center">
 <img width="441" height="383" alt="ME" src="https://github.com/user-attachments/assets/68a0c51d-6ff3-4b97-91aa-c3dcdd972fa5" />
@@ -684,6 +684,8 @@ For this lab, we will use HR, IT, and Sales as Department OUs to mimic a real sc
 
 <details>
   <summary>Adding users with a script</summary>
+
+## Adding Users 
 
 
 
