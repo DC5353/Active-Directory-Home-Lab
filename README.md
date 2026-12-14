@@ -711,14 +711,21 @@ In this GitHub repository, download or copy & paste the script and names. "Scrip
 
 <img width="1464" height="955" alt="things" src="https://github.com/user-attachments/assets/3526b949-0727-448b-aa0f-3cc680e7ba32" />
 
+Now run "Windows PowerShell ISE" by clicking the Windows Icon and typing it in. 
 
+<img width="1467" height="954" alt="ISE" src="https://github.com/user-attachments/assets/32a83bfd-fd3e-4477-b7cf-98c6fee476ad" />
 
+Click on the white paper under `File` for a new script text.
 
+<img width="1300" height="792" alt="adq" src="https://github.com/user-attachments/assets/bc263ae6-d742-4f36-a585-ecb388b76297" />
 
+Now click `File` > Open > then it will show "Mass Users" with "Script for adding users.ps1".
 
+<img width="1307" height="791" alt="1" src="https://github.com/user-attachments/assets/cc012333-6218-4366-987a-b7e16ddc2f42" />
 
+Now, because I did "Sales" already with "Names.txt", I will be changing $OU_NAME to "HR" and $USER_FIRST_LAST_LIST = Get-Content ".\Names2.txt" 
 
-
+<img width="1298" height="788" alt="Change" src="https://github.com/user-attachments/assets/e19e2282-63bf-483e-96c8-cfc3fefcd481" />
 
 
 
