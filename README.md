@@ -703,12 +703,13 @@ Now create a folder on the desktop called "Mass Users" by right-clicking the des
 
 <img width="1455" height="952" alt="Mass U" src="https://github.com/user-attachments/assets/ab45b66b-89b2-473f-9627-a6f1aed57f8b" />
 
-In this GitHub repository, download or copy & paste the script and names.
+In this GitHub repository, download or copy & paste the script and names. "Script for adding users.ps1", "Names.txt", and "Names2.txt".
 
 <p align="center">
 <img width="268" height="168" alt="Script   N" src="https://github.com/user-attachments/assets/acd5e671-1a68-40f4-bd26-5b3923dac718" />
 <p/>
 
+<img width="1464" height="955" alt="things" src="https://github.com/user-attachments/assets/3526b949-0727-448b-aa0f-3cc680e7ba32" />
 
 
 
