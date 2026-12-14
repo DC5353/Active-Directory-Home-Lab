@@ -1,4 +1,4 @@
-$OU_NAME              = "Sales"
+$OU_NAME              = "HR"
 $USER_FIRST_LAST_LIST = Get-Content ".\Names.txt" | Where-Object { $_.Trim() }
 $domain               = (Get-ADDomain).DNSRoot
 $PASSWORD_FOR_USERS   = "Gr33n!Lamp#Winter47"
