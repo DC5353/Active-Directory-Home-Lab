@@ -695,6 +695,7 @@ To add multiple users, navigate to `Active Directory Users and Computers` to see
 
 In this example, it will use the OU "HR". 
 
+<img width="755" height="530" alt="HR1" src="https://github.com/user-attachments/assets/b65fbe7e-269d-405e-8091-b837b037f85a" />
 
 
   
