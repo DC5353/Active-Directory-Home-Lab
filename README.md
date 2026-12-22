@@ -740,24 +740,10 @@ Now run the Script by clicking the green play button.
 <img width="1303" height="791" alt="4" src="https://github.com/user-attachments/assets/66ddef33-2527-41d0-9040-3a4e37b512c2" />
 
 <img width="1307" height="785" alt="5" src="https://github.com/user-attachments/assets/2ba708d1-ca2b-467c-b924-cb9e8d620acf" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
+ 
 </details>
 
-
+ ## Windows 11 Connecting to the Server
 
 
 
