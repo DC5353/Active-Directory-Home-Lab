@@ -747,7 +747,7 @@ Now run the Script by clicking the green play button.
 
  **Note:** `Press any key to boot from CD or DVD": This prompt only shows for a few seconds. If you miss it, the VM skips to the empty virtual disk and displays "No bootable device." If that happens, restart the VM and press any key as soon as the prompt appears. Memory and disk: Allocate at least 4 GB of RAM and 64 GB of disk space.`
 
-`Connecting to Windows Server 2022: Use Windows 11 Pro so you can join the Active Directory domain and sign in with domain accounts, without having to create a separate local user account. Home can't join a domain.`
+`Connecting to Windows Server 2022: Use Windows 11 Pro so you can join the Active Directory domain and sign in with domain accounts, without having to create a separate local user account. Home can't join the domain.`
  
 
 <details>
