@@ -748,7 +748,7 @@ Now run the Script by clicking the green play button.
  **Note:** `Boot tip: The "Press any key to boot from CD or DVD" prompt appears for only a few seconds. If you miss it, the VM shows "No bootable device," so restart it and press a key right away.
 Specs: 4 GB RAM, 64 GB disk.`
 
-`Edition: Windows 11 Pro is required to join the Windows Server 2022 domain.`
+`Edition: Windows 11 Pro or Education is required to join the Windows Server 2022 domain.`
  
 
 <details>
