@@ -747,6 +747,9 @@ Now run the Script by clicking the green play button.
 
  **Note:** `"Press any key to boot from CD or DVD": this prompt appears for only a few seconds. If you miss it, the VM falls through to the empty disk and shows "no bootable device." Restart the VM and press a key right away. Memory and disk: give it at least 4 GB of RAM and 64 GB of disk space.`
 
+`To connect to Windows 2022 Server, you'll need Pro to easily connect without needing to create a user account and be able to join the Active Directory.  `
+ 
+
 <details>
 <summary>Connecting to the domain</summary>
 
