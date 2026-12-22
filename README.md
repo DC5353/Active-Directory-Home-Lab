@@ -753,7 +753,7 @@ Now run the Script by clicking the green play button.
 <details>
 <summary>Connecting to the domain</summary>
 
-To connect, click "Set up for work or school".
+To connect, click "Set up for work or school", then click `Next`.
 
 <p align="center">
 <img width="958" height="772" alt="Win11" src="https://github.com/user-attachments/assets/9003ec00-8226-446c-93ab-840a07b6419a" />
