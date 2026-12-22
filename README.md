@@ -756,7 +756,7 @@ Now run the Script by clicking the green play button.
 To connect, click "Set up for work or school".
 
 <p align="center">
-<img width="953" height="770" alt="w11" src="https://github.com/user-attachments/assets/b6fa76ac-0fa4-4e46-bdcc-8a7256172a6b" />
+<img width="958" height="772" alt="Win11" src="https://github.com/user-attachments/assets/9003ec00-8226-446c-93ab-840a07b6419a" />
 <p/>
 
 
