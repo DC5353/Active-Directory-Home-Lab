@@ -599,7 +599,7 @@ To simplify the process, enter your name, then click `Next`.
 <img width="441" height="383" alt="ME" src="https://github.com/user-attachments/assets/68a0c51d-6ff3-4b97-91aa-c3dcdd972fa5" />
 <p/>
 
-Next, input a password, uncheck "User must change password at next logon", and check "Password never expires"; then click `Next`.
+Next, enter a password, uncheck "User must change password at next logon", and check "Password never expires"; then click `Next`.
 
 <p align="center">
 <img width="439" height="379" alt="NF" src="https://github.com/user-attachments/assets/de411bcd-39e1-4f18-a2d1-cead100bada4" />
@@ -748,12 +748,7 @@ Now run the Script by clicking the green play button.
  **Note:** `"Press any key to boot from CD or DVD": this prompt appears for only a few seconds. If you miss it, the VM falls through to the empty disk and shows "no bootable device." Restart the VM and press a key right away. Memory and disk: give it at least 4 GB of RAM and 64 GB of disk space.`
 
 <details>
-
-
-
-
-
-<summary> </summary>
+<summary>Connecting to the domain</summary>
 
 
   
