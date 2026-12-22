@@ -745,10 +745,9 @@ Now run the Script by clicking the green play button.
 
  ## Windows 11 Pro Connecting to the Server
 
- **Note:** `Boot tip: The "Press any key to boot from CD or DVD" prompt appears for only a few seconds. If you miss it, the VM shows "No bootable device," so restart it and press a key right away.
-Specs: 4 GB RAM, 64 GB disk.`
+ **Note:** `Press any key to boot from CD or DVD": This prompt only shows for a few seconds. If you miss it, the VM skips to the empty virtual disk and displays "No bootable device." If that happens, restart the VM and press any key as soon as the prompt appears. Memory and disk: Allocate at least 4 GB of RAM and 64 GB of disk space.`
 
-`Edition: Windows 11 Pro or Education is required to join the Windows Server 2022 domain.`
+`Connecting to Windows Server 2022: Use Windows 11 Pro so you can join the Active Directory domain and sign in with domain accounts, without having to create a separate local user account. Home can't join a domain.`
  
 
 <details>
